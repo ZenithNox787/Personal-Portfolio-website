@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abhyuday Shukla - B.Tech CSE Student, Python Developer, Backend Learner, Future AI Engineer at NIET Greater Noida">
+<meta name="keywords" content="Python Developer, Backend Developer, Computer Science Student, NIET Greater Noida, Software Engineer Portfolio, REST API Developer, GitHub Portfolio">
+<meta name="author" content="Abhyuday Shukla">
+<meta property="og:title" content="Abhyuday Shukla | Developer Portfolio">
+<meta property="og:description" content="B.Tech CSE Student | Python Developer | Backend Learner | Future AI Engineer">
+<title>Abhyuday Shukla | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ========================
+     NAVBAR
+     ======================== -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Abhyuday.</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeBtn" title="Toggle theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+  <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+  <a href="#certificates" onclick="closeMobileMenu()">Certificates</a>
+  <a href="#journey" onclick="closeMobileMenu()">Journey</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- ========================
+     HERO
+     ======================== -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-badge">Available for Internships &amp; Projects</div>
+        <h1 class="hero-title">
+          Hi, I'm <br>
+          <span class="hero-title-grad">Abhyuday<br>Shukla</span>
+        </h1>
+        <p class="hero-subtitle">B.Tech CSE Student · Python Developer · Future AI Engineer</p>
+        <div class="typing-wrapper">
+          &gt; <span id="typed"></span><span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Currently pursuing B.Tech in Computer Science &amp; Engineering at NIET, Greater Noida (2025–2029). I enjoy building backend applications, REST APIs, and solving problems — continuously learning modern technologies.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">⚡ View Projects</a>
+          <a href="ABHYUDAY_SHUKLA_287167.pdf" download class="btn btn-ghost">📄 Download Resume</a>
+          <a href="#contact" class="btn btn-ghost">✉️ Contact Me</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num" data-count="5">0</div>
+            <div class="stat-label">Certificates</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="2025">0</div>
+            <div class="stat-label">Batch</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="4">0</div>
+            <div class="stat-label">Languages</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="window-bar">
+            <span class="dot dot-r"></span>
+            <span class="dot dot-y"></span>
+            <span class="dot dot-g"></span>
+            <span class="window-title">abhyuday.py</span>
+          </div>
+          <div class="code-body">
+            <div class="code-line"><span class="c-ln">1</span><span class="c-kw">class </span><span class="c-cl">Developer</span>:</div>
+            <div class="code-line"><span class="c-ln">2</span>&nbsp;</div>
+            <div class="code-line"><span class="c-ln">3</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-kw">def </span><span class="c-fn">__init__</span>(self):</div>
+            <div class="code-line"><span class="c-ln">4</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.name = <span class="c-str">"Abhyuday Shukla"</span></div>
+            <div class="code-line"><span class="c-ln">5</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.college = <span class="c-str">"NIET"</span></div>
+            <div class="code-line"><span class="c-ln">6</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.batch = <span class="c-num">2029</span></div>
+            <div class="code-line"><span class="c-ln">7</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.skills = [</div>
+            <div class="code-line"><span class="c-ln">8</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"Python"</span>, <span class="c-str">"C"</span>, <span class="c-str">"SQL"</span>,</div>
+            <div class="code-line"><span class="c-ln">9</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"Git"</span></div>
+            <div class="code-line"><span class="c-ln">10</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</div>
+            <div class="code-line"><span class="c-ln">11</span>&nbsp;</div>
+            <div class="code-line"><span class="c-ln">12</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-kw">def </span><span class="c-fn">goal</span>(self):</div>
+            <div class="code-line"><span class="c-ln">13</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-kw">return </span><span class="c-str">"Backend + AI Engineer"</span></div>
+            <div class="code-line"><span class="c-ln">14</span>&nbsp;</div>
+            <div class="code-line"><span class="c-ln">15</span><span class="c-cm"># Initializing...</span></div>
+            <div class="code-line"><span class="c-ln">16</span>me = <span class="c-cl">Developer</span>()</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     ABOUT
+     ======================== -->
+<section id="about">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">👤 About Me</span>
+      <h2 class="section-title">Who <span>I Am</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I am a Computer Science undergraduate passionate about backend development, problem solving, Python programming, and modern web technologies.</p>
+        <p>I enjoy building scalable applications and continuously improving my technical skills. My goal is to become a software engineer specializing in backend systems and AI-powered applications.</p>
+        <p>Currently in my second year at NIET Greater Noida, I'm focused on building a strong foundation in programming, data structures, and system design — learning something new every day.</p>
+        <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px;">
+          <!-- <div class="tag">🎯 Backend Dev</div> -->
+          <div class="tag">🐍 Python</div>
+          <div class="tag">🤖 AI Enthusiast</div>
+          <div class="tag">📚 NIET '29</div>
+          <div class="tag">⚡ Fast Learner</div>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="glass-card reveal reveal-delay-1">
+          <div class="card-icon">🎓</div>
+          <div class="card-title">Education</div>
+          <div class="card-sub">
+            <strong style="color: var(--text)">NIET Greater Noida</strong><br>
+            Bachelor of Technology<br>
+            Computer Science &amp; Engineering<br>
+            <span style="color: var(--accent); font-weight: 600;">2025 – 2029</span>
+          </div>
+        </div>
+        <div class="glass-card reveal reveal-delay-2">
+          <div class="card-icon">💻</div>
+          <div class="card-title">Interests</div>
+          <div class="interest-tags">
+            <!-- <span class="tag">Backend Development</span> -->
+            <span class="tag">Python</span>
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Database Design</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Data Structures</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     SKILLS
+     ======================== -->
+<section id="skills">
+  <div class="container">
+
+    <div class="reveal">
+      <span class="section-tag">⚡ Skills</span>
+      <h2 class="section-title">Technical <span>Arsenal</span></h2>
+      <p class="section-sub">
+        Technologies and tools I work with, continuously expanding my stack.
+      </p>
+    </div>
+
+    <div class="skills-grid reveal">
+
+      <!-- Programming -->
+      <div class="glass-card">
+        <div class="skill-group-title">Programming Languages</div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <div class="skill-name"><span class="skill-icon">🐍</span> Python</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <div class="skill-name"><span class="skill-icon">🔵</span> C</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <div class="skill-name"><span class="skill-icon">🗄️</span> SQL</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frontend + Backend -->
+      <div class="glass-card">
+
+        <div class="skill-group-title">Frontend</div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <div class="skill-name"><span class="skill-icon">🌐</span> HTML</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <div class="skill-name"><span class="skill-icon">🎨</span> CSS</div>
+          </div>
+        </div>
+
+        <div style="margin-top:24px;">
+          <div class="skill-group-title">Backend / APIs</div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <div class="skill-name"><span class="skill-icon">⚙️</span> REST APIs</div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <div class="skill-name"><span class="skill-icon">🛢️</span> MySQL</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Tools -->
+    <div class="reveal" style="margin-top:24px;">
+      <div class="glass-card">
+        <div class="skill-group-title">Tools &amp; Environment</div>
+
+        <div class="tools-grid">
+          <div class="tool-badge">🔧 Git</div>
+          <div class="tool-badge">🐙 GitHub</div>
+          <div class="tool-badge">💻 VS Code</div>
+          <div class="tool-badge">🐍 PyCharm</div>
+          <div class="tool-badge">🖥️ Linux</div>
+          <div class="tool-badge">📋 Markdown</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ========================
+     PROJECTS
+     ======================== -->
+<section id="projects">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">🚀 Projects</span>
+      <h2 class="section-title">GitHub <span>Repositories</span></h2>
+      <p class="section-sub">Live data from GitHub — my actual work, automatically updated.</p>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Fetching repositories from GitHub...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     CERTIFICATES
+     ======================== -->
+<section id="certificates">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">🏆 Certificates</span>
+      <h2 class="section-title">Credentials &amp; <span>Achievements</span></h2>
+      <p class="section-sub">Verified certifications from Infosys Springboard &amp; NASSCOM.</p>
+    </div>
+    <div class="certs-grid">
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-badge badge-infosys">✦ Infosys Springboard</div>
+        <div class="cert-name">Programming in C</div>
+        <div class="cert-date">📅 November 9, 2025</div>
+        <a href="Programming_In_C.pdf" target="_blank" class="cert-verify">🔍 View Certificate ↗</a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-badge badge-infosys">✦ Infosys Springboard</div>
+        <div class="cert-name">Next Gen Technologies</div>
+        <div class="cert-date">📅 November 5, 2025</div>
+        <a href="Next_Gen_technology.pdf" target="_blank" class="cert-verify">🔍 View Certificate ↗</a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-badge badge-infosys">✦ Infosys Springboard</div>
+        <div class="cert-name">Web Development using HTML &amp; CSS Foundation</div>
+        <div class="cert-date">📅 November 16, 2025</div>
+        <a href="TechA_Web_Development_using_HTML_and_CSS_Foundation_.pdf" target="_blank" class="cert-verify">🔍 View Certificate ↗</a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-badge badge-infosys">✦ Infosys Springboard</div>
+        <div class="cert-name">Programming Fundamentals using Python — Science Graduates</div>
+        <div class="cert-date">📅 March 25, 2026</div>
+        <a href="Programming_Fundamentals_using_Python_-_Science_Graduates.pdf" target="_blank" class="cert-verify">🔍 View Certificate ↗</a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-badge badge-infosys">✦ Infosys Springboard</div>
+        <div class="cert-name">Data Structures &amp; Algorithms using Python — Part 1</div>
+        <div class="cert-date">📅 March 25, 2026</div>
+        <a href="#" class="cert-verify">🔍 View Certificate ↗</a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-badge badge-nasscom">✦ NASSCOM FutureSkills</div>
+        <div class="cert-name">Digital Edge 101</div>
+        <div class="cert-date">📅 March 26, 2026</div>
+        <a href="#" class="cert-verify">🔍 View Certificate ↗</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     GITHUB STATS
+     ======================== -->
+<section id="github-stats">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">📊 GitHub Stats</span>
+      <h2 class="section-title">My <span>Activity</span></h2>
+      <p class="section-sub">Live stats from my GitHub profile — transparency in progress.</p>
+    </div>
+    <div class="stats-grid reveal">
+      <div class="stats-img stats-streak">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZenithNox787&theme=tokyonight&hide_border=true&background=0a0a14&ring=6366f1&fire=a855f7&currStreakLabel=6366f1" alt="GitHub Streak" loading="lazy">
+      </div>
+      <div class="stats-img stats-full" style="padding: 0;">
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZenithNox787&bg_color=0a0a14&color=6366f1&line=a855f7&point=06b6d4&area=true&hide_border=true" alt="Contribution Graph" loading="lazy" style="border-radius: 16px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     JOURNEY / TIMELINE
+     ======================== -->
+<section id="journey">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">🗺️ Journey</span>
+      <h2 class="section-title">Learning <span>Milestones</span></h2>
+      <p class="section-sub">My path so far — every step building toward the engineer I aim to be.</p>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Aug 2025</div>
+        <div class="timeline-title">🎓 Started B.Tech at NIET Greater Noida</div>
+        <div class="timeline-desc">Enrolled in Computer Science &amp; Engineering at NIET, Greater Noida. Beginning of an exciting journey into software engineering.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Nov 5, 2025</div>
+        <div class="timeline-title">✅ Completed Next Gen Technologies — Infosys</div>
+        <div class="timeline-desc">Earned certification in Next Gen Technologies from Infosys Springboard, exploring emerging tech landscape.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Nov 9, 2025</div>
+        <div class="timeline-title">✅ Completed Programming in C — Infosys</div>
+        <div class="timeline-desc">Built a strong foundation in C programming, covering pointers, memory management, and core programming concepts.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Nov 16, 2025</div>
+        <div class="timeline-title">✅ Completed Web Development (HTML &amp; CSS) — Infosys</div>
+        <div class="timeline-desc">Completed TechA Web Development using HTML and CSS Foundation Certification, entering the world of frontend.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Mar 25, 2026</div>
+        <div class="timeline-title">✅ Completed Python Fundamentals &amp; DSA — Infosys</div>
+        <div class="timeline-desc">Completed both Programming Fundamentals using Python and Data Structures &amp; Algorithms using Python (Part 1).</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Mar 26, 2026</div>
+        <div class="timeline-title">✅ Completed Digital Edge 101 — NASSCOM</div>
+        <div class="timeline-desc">Earned NASSCOM FutureSkills Digital Edge 101 certification, aligned to IT-ITeS industry competency standards.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2026 →</div>
+        <div class="timeline-title">🔥 Currently Learning Backend Development</div>
+        <div class="timeline-desc">Diving deep into REST APIs, databases, Python backend frameworks, and building personal projects on GitHub.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     ACHIEVEMENTS
+     ======================== -->
+<section id="achievements" style="background: var(--bg2);">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">🏅 Achievements</span>
+      <h2 class="section-title">What I've <span>Accomplished</span></h2>
+    </div>
+    <div class="achievements-grid">
+      <div class="achievement-card reveal">
+        <div class="ach-icon">🎓</div>
+        <div class="ach-text">
+          <h4>6 Technical Certifications</h4>
+          <p>Earned 6 verified certificates from Infosys Springboard &amp; NASSCOM within first year of B.Tech.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-1">
+        <div class="ach-icon">🐍</div>
+        <div class="ach-text">
+          <h4>Python Proficiency</h4>
+          <p>Strong foundation in Python including fundamentals, OOP, and data structures &amp; algorithms.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-2">
+        <div class="ach-icon">🌐</div>
+        <div class="ach-text">
+          <h4>Web Development Foundation</h4>
+          <p>Certified in HTML &amp; CSS web development, building responsive frontend interfaces.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-3">
+        <div class="ach-icon">⚡</div>
+        <div class="ach-text">
+          <h4>Active GitHub Portfolio</h4>
+          <p>Consistently building and pushing projects to GitHub, growing a public development portfolio.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal">
+        <div class="ach-icon">🔧</div>
+        <div class="ach-text">
+          <h4>Backend Development Journey</h4>
+          <p>Actively learning REST APIs, backend architecture, and database design patterns in Python.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-1">
+        <div class="ach-icon">🤖</div>
+        <div class="ach-text">
+          <h4>AI &amp; Future Tech Awareness</h4>
+          <p>Completed Next Gen Technologies cert, staying current with AI, ML, and emerging tech trends.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     CONTACT
+     ======================== -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">✉️ Contact</span>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <p class="section-sub">Whether you have a project idea, want to collaborate, or just want to say hi — my inbox is open.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <h3 style="font-family: 'Poppins'; font-weight: 700; margin-bottom: 24px; font-size: 1.1rem;">Connect with me</h3>
+        <div class="contact-links">
+          <a href="https://github.com/ZenithNox787" target="_blank" class="contact-link">
+            <span class="contact-link-icon">🐙</span>
+            <div>
+              <div class="contact-link-text">GitHub</div>
+              <div class="contact-link-val">ZenithNox787</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/abhyuday-shukla-4a60b4399/" target="_blank" class="contact-link">
+            <span class="contact-link-icon">💼</span>
+            <div>
+              <div class="contact-link-text">LinkedIn</div>
+              <div class="contact-link-val">Abhyuday Shukla </div>
+            </div>
+          </a>
+          <a href="mailto:abhyudayshukla787@gmail.com" class="contact-link">
+            <span class="contact-link-icon">📧</span>
+            <div>
+              <div class="contact-link-text">Email</div>
+              <div class="contact-link-val">abhyudayshukla787@gmail.com</div>
+            </div>
+          </a>
+        </div>
+        <div class="glass-card" style="margin-top: 0;">
+          <div class="card-icon">🤝</div>
+          <div class="card-title">Open to Opportunities</div>
+          <div class="card-sub">Looking for internships, project collaborations, and learning opportunities. Let's build something great together.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================
+     FOOTER
+     ======================== -->
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="https://github.com/ZenithNox787" target="_blank" class="footer-link" title="GitHub">🐙</a>
+      <a href="https://www.linkedin.com/in/abhyuday-shukla-4a60b4399/" target="_blank" class="footer-link" title="LinkedIn">💼</a>
+    </div>
+    <p class="footer-text">Designed &amp; Developed by <span>Abhyuday Shukla</span> · © 2026 · All rights reserved</p>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" id="backTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
