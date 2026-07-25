@@ -1,11 +1,9 @@
 # Personal-Portfolio-website
-# 🌐 InAmigos Foundation – Demo Website
+# 🌐 InAmigos Foundation – Portfolio-website
 
-A responsive demo website created as part of my internship task at **InAmigos Foundation**.
+A responsive Portfolio-website created as part of my internship task at **InAmigos Foundation**.
 
 This project was built to explore modern AI-assisted web development workflows. As part of the internship, interns were encouraged to use Generative AI tools during development. I used **ChatGPT** and **Claude** to assist with code generation, brainstorming, debugging, and UI ideas, while I customized, integrated, tested, and refined the final website.
-
-> **Note:** This is a demo website created for internship learning purposes. It is **not** the official website of InAmigos Foundation.
 
 ---
 
@@ -51,31 +49,10 @@ Through this project, I gained practical experience in:
 ├── index.html
 ├── style.css
 ├── script.js
-├── assets/
 └── README.md
 ```
 
----
 
-## 📸 Screenshots
-
-Add screenshots of the homepage and other sections here.
-
-Example:
-
-```
-screenshots/
-├── home.png
-├── about.png
-├── gallery.png
-└── mobile.png
-```
-
----
-
-## ⚠️ Disclaimer
-
-This project was created solely for educational and internship purposes. Any logos, images, or branding belong to their respective owners and are used only as part of the assigned internship task.
 
 ---
 
