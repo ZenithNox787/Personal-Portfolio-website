@@ -1,50 +1,38 @@
-# Personal-Portfolio-website
-# 🌐 InAmigos Foundation – Portfolio-website
+## Personal Portfolio Website
 
-A responsive Portfolio-website created as part of my internship task at **InAmigos Foundation**.
+A modern, responsive personal portfolio website showcasing my profile, skills, projects, and achievements.
 
-This project was built to explore modern AI-assisted web development workflows. As part of the internship, interns were encouraged to use Generative AI tools during development. I used **ChatGPT** and **Claude** to assist with code generation, brainstorming, debugging, and UI ideas, while I customized, integrated, tested, and refined the final website.
+This website was developed as an internship assignment. During development, I used **ChatGPT** and **Claude** as AI coding assistants for brainstorming, generating code, debugging, and improving the user interface. The final implementation, customization, testing, and integration were completed by me.
 
----
+## ✨ Features
 
-## 🚀 Features
+* Responsive design for desktop, tablet, and mobile
+* Modern and clean user interface
+* Smooth scrolling navigation
+* Animated sections
+* Skills showcase
+* Project portfolio
+* Contact section
+* Interactive JavaScript components
 
-* Responsive design for desktop and mobile
-* Modern landing page UI
-* Smooth scrolling and animations
-* Interactive navigation
-* Volunteer and donation sections
-* Gallery section
-* About the NGO
-* Clean and organized code structure
-
----
-
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
 * HTML5
 * CSS3
 * JavaScript (Vanilla)
-* ChatGPT (AI-assisted development)
-* Claude (AI-assisted development)
 
----
+## 🤖 AI-Assisted Development
 
-## 📚 What I Learned
+This project was created using an AI-assisted development workflow with:
 
-Through this project, I gained practical experience in:
+* ChatGPT
+* Claude
 
-* Building responsive web pages
-* Structuring HTML, CSS, and JavaScript projects
-* Customizing and improving AI-generated code
-* Debugging frontend issues
-* Working with AI as a development assistant rather than relying on generated code without understanding it
+These tools were used to accelerate development, assist with debugging, and explore UI ideas. The generated code was reviewed, customized, and refined throughout the development process.
 
----
+## 📂 Project Structure
 
-## 📁 Project Structure
-
-```
+```text
 .
 ├── index.html
 ├── style.css
@@ -52,19 +40,26 @@ Through this project, I gained practical experience in:
 └── README.md
 ```
 
+## 🚀 Getting Started
 
+1. Clone the repository:
 
----
+```bash
+git clone https://github.com/ZenithNox787/Personal-Portfolio-website.git
+```
 
-## 🙏 Acknowledgements
+2. Open the project folder.
 
-* InAmigos Foundation for providing the internship task.
-* ChatGPT and Claude for assisting in the development workflow.
+3. Launch `index.html` in your preferred web browser.
 
----
+No additional dependencies or installation are required.
 
-## 📬 Feedback
+## 📌 Notes
 
-Suggestions and feedback are always welcome. Feel free to open an issue or submit a pull request.
+* This project was built as part of an internship assignment.
+* It demonstrates modern frontend development practices and AI-assisted coding workflows.
+* Feel free to fork the repository and explore the implementation.
 
-If you found this project useful, consider giving it a ⭐.
+## 📄 License
+
+This project is available for learning and educational purposes.
